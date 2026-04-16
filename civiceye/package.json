@@ -1,0 +1,21 @@
+{
+  "name": "civiceye",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CivicEye – A Smart AI-Based System for Reporting and Managing Civic Issues",
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "dev:web": "npm --prefix apps/web run dev",
+    "dev:api": "npm --prefix apps/api run dev",
+    "dev:ai": "python -m uvicorn main:app --reload --port 8000",
+    "dev": "concurrently -n web,api -c blue,green \"npm --prefix apps/web run dev\" \"npm --prefix apps/api run dev\"",
+    "dev:all": "concurrently -n web,api,ai -c blue,green,magenta \"npm --prefix apps/web run dev\" \"npm --prefix apps/api run dev\" \"python -c \\\"import sys;print('Run AI service from services/ai after installing requirements.')\\\"\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
+

@@ -1,0 +1,47 @@
+# Global .gitignore for civiceye project
+# Node dependencies
+node_modules/
+# Build outputs
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+
+# Uploads and runtime data
+apps/api/uploads/
+
+# Environment files
+.env
+.env.*
+
+# Misc
+coverage/
+*.local
+
+# Ignore docker-compose override files
+docker-compose.override.yml
